@@ -1,4 +1,4 @@
-package com.example.mysnackorder.ui.theme
+package com.example.mysnackorder.theme
 
 import androidx.compose.ui.graphics.Color
 
